@@ -22,3 +22,6 @@
 ---
 
 ### 🌐 Connect With Me
+
+<p align="left">
+  <a href="mailto:vaidiksingh54@gmail.com" target="_blank">
