@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 80" width="850" height="80" role="img" aria-label="Animated physics leaves divider">
+  <defs>
+    <g id="leaf">
+      <path d="M0,-10 L2,-4 L8,-6 L4,-1 L9,2.5 L3,3.5 L4,8 L0,5.5 L-4,8 L-3,3.5 L-9,2.5 L-4,-1 L-8,-6 L-2,-4 Z" fill="#ef4444"/>
+    </g>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="40" x2="830" y2="40" stroke="url(#lineGrad)" stroke-width="1.5"/>
+
+  <!-- Physics orbiting & swaying leaves -->
+  <g opacity="0.85">
+    <use href="#leaf" transform="scale(0.8)">
+      <animateMotion path="M 60,-10 Q 120,40 80,90" dur="4.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.5s" repeatCount="indefinite" additive="sum"/>
+    </use>
+    <use href="#leaf" transform="scale(0.65)">
+      <animateMotion path="M 240,-10 Q 190,40 250,90" dur="5.2s" begin="1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4.1s" repeatCount="indefinite" additive="sum"/>
+    </use>
+    <use href="#leaf" transform="scale(0.85)">
+      <animateMotion path="M 430,-10 Q 480,40 420,90" dur="4.8s" begin="0.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.8s" repeatCount="indefinite" additive="sum"/>
+    </use>
+    <use href="#leaf" transform="scale(0.7)">
+      <animateMotion path="M 620,-10 Q 570,40 630,90" dur="5.6s" begin="1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4.4s" repeatCount="indefinite" additive="sum"/>
+    </use>
+    <use href="#leaf" transform="scale(0.75)">
+      <animateMotion path="M 780,-10 Q 740,40 790,90" dur="4.9s" begin="0.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.9s" repeatCount="indefinite" additive="sum"/>
+    </use>
+  </g>
+
+  <!-- Glowing physics pulse dots travelling along the divider -->
+  <circle cx="20" cy="40" r="3" fill="#60a5fa">
+    <animate attributeName="cx" values="20;830;20" dur="8s" repeatCount="indefinite" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" calcMode="spline"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="830" cy="40" r="2.5" fill="#f472b6">
+    <animate attributeName="cx" values="830;20;830" dur="6.5s" repeatCount="indefinite" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" calcMode="spline"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
