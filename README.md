@@ -14,3 +14,4 @@
 ### 🚀 About Me
 
 - 🔭 I’m currently working on **[Quickshare project](https://github.com/bhaumiksingh06221/QuickSure)**
+- 🌱 I’m currently learning **Python, C / C++**
