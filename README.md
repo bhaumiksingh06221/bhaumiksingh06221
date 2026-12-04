@@ -6,3 +6,9 @@
   <img src="https://komarev.com/ghpvc/?username=bhaumiksingh06221&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
   <a href="https://github.com/bhaumiksingh06221">
     <img src="https://img.shields.io/github/followers/bhaumiksingh06221?label=Follow%20%40bhaumiksingh06221&style=for-the-badge&color=8b5cf6&logo=github" alt="Follow Bhaumik Singh" />
+  </a>
+</div>
+
+---
+
+### 🚀 About Me
