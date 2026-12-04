@@ -32,3 +32,5 @@
   </a>
   <a href="https://discord.gg/ikrookiie69" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://linkedin.com/in/bhaumiksingh06221" target="_blank">
