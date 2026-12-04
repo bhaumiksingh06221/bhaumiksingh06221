@@ -16,3 +16,4 @@
 - 🔭 I’m currently working on **[Quickshare project](https://github.com/bhaumiksingh06221/QuickSure)**
 - 🌱 I’m currently learning **Python, C / C++**
 - 💬 Ask me about **Flask API, React, Next.js**
+- 📫 How to reach me: **[vaidiksingh54@gmail.com](mailto:vaidiksingh54@gmail.com)**
