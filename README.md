@@ -44,3 +44,8 @@
   </a>
   <a href="https://dribbble.com/bhaumiksingh06221" target="_blank">
     <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="./assets/physics-leaves.svg" alt="Animated physics leaves divider" width="100%" />
