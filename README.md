@@ -18,3 +18,7 @@
 - 💬 Ask me about **Flask API, React, Next.js**
 - 📫 How to reach me: **[vaidiksingh54@gmail.com](mailto:vaidiksingh54@gmail.com)**
 - ⚡ Fun fact: **I am very funny 😂😂**
+
+---
+
+### 🌐 Connect With Me
