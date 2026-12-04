@@ -52,3 +52,5 @@
 </div>
 
 ### 💼 Tech Stack
+
+#### Languages
