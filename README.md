@@ -29,3 +29,5 @@
   </a>
   <a href="https://instagram.com/happy06221" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://discord.gg/ikrookiie69" target="_blank">
