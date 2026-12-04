@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 200" width="850" height="200" role="img" aria-label="Bhaumik Singh - Full Stack Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="196" rx="16"/>
+    </clipPath>
+    <g id="mapleLeaf">
+      <path d="M0,-12 L2.5,-5 L9,-7 L5,-1 L10,3 L3.5,4 L4.5,9 L0,6.5 L-4.5,9 L-3.5,4 L-10,3 L-5,-1 L-9,-7 L-2.5,-5 Z" fill="#ef4444"/>
+    </g>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 34px; font-weight: 800; fill: url(#titleGrad); }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 500; fill: #cbd5e1; letter-spacing: 0.4px; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #93c5fd; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="846" height="196" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Ambient physics glow orbs -->
+    <circle cx="140" cy="60" r="120" fill="url(#glow1)">
+      <animate attributeName="cx" values="140;220;140" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;130;60" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="710" cy="140" r="130" fill="url(#glow2)">
+      <animate attributeName="cx" values="710;630;710" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="140;70;140" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Bouncing physics particles -->
+    <circle cx="90" cy="40" r="3" fill="#60a5fa" opacity="0.7">
+      <animate attributeName="cy" values="30;170;30" dur="4.2s" repeatCount="indefinite" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" calcMode="spline"/>
+      <animate attributeName="cx" values="90;150;90" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="160" r="3.5" fill="#a78bfa" opacity="0.7">
+      <animate attributeName="cy" values="170;25;170" dur="5.1s" repeatCount="indefinite" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" calcMode="spline"/>
+      <animate attributeName="cx" values="760;700;760" dur="8.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="425" cy="25" r="2.5" fill="#34d399" opacity="0.65">
+      <animate attributeName="cy" values="25;175;25" dur="6.3s" repeatCount="indefinite" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" calcMode="spline"/>
+      <animate attributeName="cx" values="425;485;425" dur="9.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Falling maple leaves with gravity + sinusoidal wind sway + rotation -->
+    <g opacity="0.85">
+      <use href="#mapleLeaf" transform="scale(0.85)">
+        <animateMotion path="M 110,-20 Q 150,50 95,120 T 130,225" dur="6.5s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.5s" repeatCount="indefinite" additive="sum"/>
+      </use>
+    </g>
+    <g opacity="0.75">
+      <use href="#mapleLeaf" transform="scale(0.7)">
+        <animateMotion path="M 290,-20 Q 250,60 315,130 T 275,225" dur="7.8s" begin="1.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5.2s" repeatCount="indefinite" additive="sum"/>
+      </use>
+    </g>
+    <g opacity="0.8">
+      <use href="#mapleLeaf" transform="scale(0.9)">
+        <animateMotion path="M 560,-20 Q 605,55 545,125 T 590,225" dur="6.9s" begin="0.6s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.8s" repeatCount="indefinite" additive="sum"/>
+      </use>
+    </g>
+    <g opacity="0.7">
+      <use href="#mapleLeaf" transform="scale(0.75)">
+        <animateMotion path="M 730,-20 Q 690,50 745,120 T 705,225" dur="8.2s" begin="2.4s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5.6s" repeatCount="indefinite" additive="sum"/>
+      </use>
+    </g>
+  </g>
+
+  <!-- Center Text -->
+  <text x="425" y="78" text-anchor="middle" class="title">Hi 👋, I'm Bhaumik Singh</text>
+  <text x="425" y="114" text-anchor="middle" class="subtitle">Full Stack Developer • CSE Student • Building &amp; Shipping from India</text>
+
+  <!-- Floating pill -->
+  <rect x="275" y="136" width="300" height="28" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="425" y="154" text-anchor="middle" class="tag">⚡ Flask • React • Next.js • Python • C/C++</text>
+</svg>
