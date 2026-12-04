@@ -49,3 +49,6 @@
 
 <div align="center">
   <img src="./assets/physics-leaves.svg" alt="Animated physics leaves divider" width="100%" />
+</div>
+
+### 💼 Tech Stack
