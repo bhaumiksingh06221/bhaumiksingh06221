@@ -11,6 +11,8 @@
 
 ---
 
+<img align="right" src="./assets/astronaut-coder.jpg" alt="Astronaut coding" width="220" />
+
 ### 🚀 About Me
 
 - 🔭 I’m currently working on **[Quickshare project](https://github.com/bhaumiksingh06221/QuickSure)**
@@ -47,9 +49,7 @@
   </a>
 </p>
 
-<div align="center">
-  <img src="./assets/physics-leaves.svg" alt="Animated physics leaves divider" width="100%" />
-</div>
+---
 
 ### 💼 Tech Stack
 
@@ -118,9 +118,7 @@
   <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
 </p>
 
-<div align="center">
-  <img src="./assets/physics-leaves.svg" alt="Animated physics leaves divider" width="100%" />
-</div>
+---
 
 ### 🐍 Contribution Snake
 
