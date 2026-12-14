@@ -146,3 +146,14 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhaumiksingh06221&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+
+---
+
+### 🎬 Vibes
+
+<div align="center">
+  <img src="./assets/slam-dunk-vibe.png" alt="Slam Dunk vibe" width="23%" />
+  <img src="./assets/late-night-coding.jpg" alt="Late night coding" width="23%" />
+  <img src="./assets/sleepy-bunny-desk.jpg" alt="Sleepy bunny at desk" width="23%" />
+  <img src="./assets/cowboy-bebop-chill.jpg" alt="Cowboy Bebop chill" width="23%" />
+</div>
