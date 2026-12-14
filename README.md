@@ -9,9 +9,13 @@
   </a>
 </div>
 
+<div align="center">
+  <img src="./assets/late-night-coding.jpg" alt="Late night coding" width="100%" />
+</div>
+
 ---
 
-<img align="right" src="./assets/astronaut-coder.jpg" alt="Astronaut coding" width="220" />
+<img align="right" src="./assets/cowboy-bebop-chill.jpg" alt="Cowboy Bebop chill" width="260" />
 
 ### 🚀 About Me
 
@@ -20,6 +24,8 @@
 - 💬 Ask me about **Flask API, React, Next.js**
 - 📫 How to reach me: **[vaidiksingh54@gmail.com](mailto:vaidiksingh54@gmail.com)**
 - ⚡ Fun fact: **I am very funny 😂😂**
+
+<br clear="right" />
 
 ---
 
@@ -52,6 +58,8 @@
 ---
 
 ### 💼 Tech Stack
+
+<img align="right" src="./assets/slam-dunk-vibe.png" alt="Slam Dunk vibe" width="260" />
 
 #### Languages
 <p>
@@ -118,6 +126,8 @@
   <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
 </p>
 
+<br clear="right" />
+
 ---
 
 ### 🐍 Contribution Snake
@@ -149,11 +159,8 @@
 
 ---
 
-### 🎬 Vibes
+<h3 align="center">✨ Thank you for reading</h3>
 
 <div align="center">
-  <img src="./assets/slam-dunk-vibe.png" alt="Slam Dunk vibe" width="23%" />
-  <img src="./assets/late-night-coding.jpg" alt="Late night coding" width="23%" />
-  <img src="./assets/sleepy-bunny-desk.jpg" alt="Sleepy bunny at desk" width="23%" />
-  <img src="./assets/cowboy-bebop-chill.jpg" alt="Cowboy Bebop chill" width="23%" />
+  <img src="./assets/sleepy-bunny-desk.jpg" alt="Sleepy bunny at desk" width="75%" />
 </div>
