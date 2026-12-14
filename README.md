@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="./assets/physics-header.svg" alt="Bhaumik Singh - Full Stack Developer" width="100%" />
-</div>
-
-
 
 <div align="center">
   <img src="./assets/late-night-coding.jpg" alt="Late night coding" width="100%" />
